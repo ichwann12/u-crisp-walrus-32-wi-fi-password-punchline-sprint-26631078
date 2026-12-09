@@ -1,0 +1,1 @@
+{"description":"One-line comedy about Wi-Fi passwords for the make.fun Wi-Fi Password Punchline Sprint.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"wifi-password-punchline","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
